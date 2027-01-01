@@ -1,6 +1,6 @@
 Copyright (c) 2027 Hamza Ahmad. All rights reserved.
 
-Project: Six FindIt (DBMS 3rd Semester Project)
+Project: Six FindIt
 
 The original source code, database design and documentation in this repository
 may be viewed for reference and academic evaluation only.
